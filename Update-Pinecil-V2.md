@@ -29,9 +29,9 @@ mkdir -p tools/blisp/data/bl70x
 
 3. **Get V2 firmware** from Github Ralim's IronOS
    
-   a. Download the newest stable [firmware release here](https://github.com/Ralim/IronOS/releases) (or a beta firmware). Hint: go to the bottom of the page, below the Assets section and get the Pinecilv2.zip file.
+   a. Download the newest stable [firmware release here](https://github.com/Ralim/IronOS/releases) or a beta firmware (go to the bottom of the page, below the Assets section, and get the `Pinecilv2.zip` file).
    
-   b. If it's in Zip form, then extract **Pinecilv2.zip** and select a language file (English = `Pinecilv2_EN.bin`).
+   b. Extract **Pinecilv2.zip** and select a language file (English = `Pinecilv2_EN.bin`).
    
    c. Move the `Pinecilv2_EN.bin` (or selected language) into the same folder as the blisp command.
    
