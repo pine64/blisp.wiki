@@ -1,15 +1,15 @@
 # Update Pinecil V2
-1. Pre-made BLISP executable works on Windows, Linux, and MacOS.
-2. Instructions on [here](https://wiki.pine64.org/wiki/Pinecil#Firmware_&_Updates) on Pinecil wiki page.
+1. The easiest way to update the V2 is using the BLISP executable: it works on Windows, Linux, and MacOS.
+2. Instructions are [here](https://wiki.pine64.org/wiki/Pinecil#Firmware_&_Updates) on Pinecil wiki page.
 3. For Troubleshooting Blisp updates, [see down below](https://github.com/pine64/blisp/wiki/Update-Pinecil-V2#troubleshooting) or [Pinecil Wiki](https://wiki.pine64.org/wiki/Pinecil_Firmware#Troubleshoot_V2_Flashing).
-4. If you prefer to build the Blisp Flasher from Code, or have an ARM archietecture (i.e., Pinebook Pro laptop), see below.
+4. If you prefer to build the Blisp Flasher from Code, or have a different need (i.e., ARM architecture), see below.
 
 
-# Build BLISP Flasher from code (for BL70x)
+## Build BLISP Flasher from code
 
-_Note: This has been tested on x86-64. The build process also works on aarch64 and armv7, and Pinebook Pro ARM._
+_Note: this has been tested for the BL706 MCU on x86-64. The build process also works on aarch64 and armv7, and Pinebook Pro ARM._
 
-## Linux Steps
+### Linux Steps
 
 1. **Linux set-up**
 ```
@@ -23,11 +23,11 @@ mkdir -p tools/blisp/data/bl70x
 ```
   Note: the blisp command will now be in `build/tools/blisp/` folder and could later be run with flags as ` ./tools/blisp/blisp` unless you cd into that folder.
    
-### Continue with the next steps if building code to update Pinecil V2.
+#### Next steps to use the custom build in Linux
 
-⛔ Do not use the Pinecil DC barrel jack while updating firmware or it may destroy your PC and pinecil. ⛔
+⛔ Do not use the Pinecil DC barrel jack while updating firmware or it may destroy the PC and pinecil. ⛔
 
-3. **Get V2 firmware** from Github Ralim's IronOS
+3. **Get Pinecil V2 firmware** from Github Ralim's IronOS
    
    a. Download the newest stable [firmware release here](https://github.com/Ralim/IronOS/releases) or a beta firmware (go to the bottom of the page, below the Assets section, and get the `Pinecilv2.zip` file).
    
@@ -58,10 +58,10 @@ Note: if a different language is selected, replace `Pinecilv2_EN.bin` above with
 
 7. Almost done: unplug from the PC and restart V2. Hold down the minus `[-]` button to see the new version number.
 
-8. Before making menu changes, it is recommended to first [Restore Settings to Default](https://github.com/Ralim/IronOS/blob/dev/Documentation/GettingStarted.md#settings-menu).
-   Simply go to Advanced settings > Restore default settings, confirm using the `[+]` button. This sets all menu items to defaults, keeps the same firmware version, and does not affect any Boot-up logo art if applicable. Setting  defaults first avoids unexpected behavior due to some changes in upgrades.
+8. Once the flashing is complete. It is recommended to next go to Advanced > Restore Default Settings [details here](https://github.com/Ralim/IronOS/blob/dev/Documentation/GettingStarted.md#settings-menu).
+   Simply go to Advanced settings > Restore default settings, confirm using the `[+]` button. This sets all menu items to defaults, keeps the same firmware version (does not affect any Boot-up logo art if applicable). This is optional, by setting defaults on new firmware first before customizing, it avoids unexpected behavior due to some new changes if you came from a very old version. IronOS usually does not change your custom settings when updating to new releases and usually it's fine.
    
-9. Congradulations, and [Stay Fluxey, my friends!](https://www.reddit.com/r/PINE64official/comments/xk9vxu/most_interesting_man_in_the_world_i_dont_always/?utm_source=share&utm_medium=web2x&context=3)
+9. Congradulations, enjoy your update and [Stay Fluxey, my friends!](https://www.reddit.com/r/PINE64official/comments/xk9vxu/most_interesting_man_in_the_world_i_dont_always/?utm_source=share&utm_medium=web2x&context=3)
 
 ## Troubleshooting
 1. If the Pinecil V2 fails to connect to the PC, check the `dmesg` command output.
