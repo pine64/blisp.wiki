@@ -66,17 +66,17 @@ Note: if a different language is selected, replace `Pinecilv2_EN.bin` above with
 # Troubleshooting
 1. If the Pinecil V2 fails to connect to the PC, check the `dmesg` command output.
 
-    a. try different cable: usb-C to C is recommended over Usb-A, especially if you are having issues.
+    a. try different cable or flip it over: usb-C to C or Usb-A to C.
     
-    b. don't use a USB hub, directly connect to the USB port on the PC or laptop.
+    b. don't use a USB hub, directly connect to the USB port on the back of the PC or laptop.
     
-    c. try different Usb ports (usb-c recommended). Sometimes the rear ports on a PC are better because they are directly connected to the motherboard.
+    c. try different Usb ports. Sometimes the rear ports on a PC are better because they are directly connected to the motherboard.
     
     d. try a different PC/laptop
     
 2. It is important to hold down the `[-]` minus button _before_ plugging in the Usb-c cable, and do not release the button for another 15-20 seconds. Try to hold it a little longer before releasing if your computer is slow and it is not working. In rare circumstances on fussy USB ports, keep holding the `[-]` for the entire update.
 
-3. If all of this fails, then join one of the [Live Community Chat channels linked](https://wiki.pine64.org/wiki/Pinecil#Community_links) in the Pinecil Wiki as volunteers there might be able to help.
+3. If all else fails, then join one of the [Live Community Chat channels linked](https://wiki.pine64.org/wiki/Pinecil#Community_links) in the Pinecil Wiki as volunteers there might be able to help.
 
 4. Open a an new issue ticket in this Github/Blisp flasher at https://github.com/pine64/blisp/issues
 
