@@ -63,7 +63,7 @@ Note: if a different language is selected, replace `Pinecilv2_EN.bin` above with
    
 9. Congradulations, enjoy your update and [Stay Fluxey, my friends!](https://www.reddit.com/r/PINE64official/comments/xk9vxu/most_interesting_man_in_the_world_i_dont_always/?utm_source=share&utm_medium=web2x&context=3)
 
-## Troubleshooting
+# Troubleshooting
 1. If the Pinecil V2 fails to connect to the PC, check the `dmesg` command output.
 
     a. try different cable: usb-C to C is recommended over Usb-A, especially if you are having issues.
