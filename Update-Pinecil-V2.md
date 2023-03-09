@@ -1,11 +1,11 @@
 # Update Pinecil V2
-1. Windows or Linux: use the easy pre-made blisp executable. 
-2. Instructions on [Pinecil Wiki firmware](https://wiki.pine64.org/wiki/Pinecil#Firmware_&_Updates)
-3. For Troubleshooting the pre-made Blisp, [see down below](https://github.com/pine64/blisp/wiki/Update-Pinecil-V2#troubleshooting) or [Pinecil Wiki](https://wiki.pine64.org/wiki/Pinecil_Firmware#Troubleshoot_V2_Flashing)
+1. Pre-made BLISP executable works on Windows, Linux, and MacOS.
+2. Instructions on [here](https://wiki.pine64.org/wiki/Pinecil#Firmware_&_Updates) on Pinecil wiki page.
+3. For Troubleshooting Blisp updates, [see down below](https://github.com/pine64/blisp/wiki/Update-Pinecil-V2#troubleshooting) or [Pinecil Wiki](https://wiki.pine64.org/wiki/Pinecil_Firmware#Troubleshoot_V2_Flashing).
 4. If you prefer to build the Blisp Flasher from Code, or have an ARM archietecture (i.e., Pinebook Pro laptop), see below.
 
 
-# Build BLISP Flasher from code for BL70x
+# Build BLISP Flasher from code (for BL70x)
 
 _Note: This has been tested on x86-64. The build process also works on aarch64 and armv7, and Pinebook Pro ARM._
 
