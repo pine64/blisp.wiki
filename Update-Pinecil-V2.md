@@ -9,9 +9,8 @@
 
 _Note: this has been tested for the BL706 MCU on x86-64. The build process also works on aarch64 and armv7, and Pinebook Pro ARM._
 
-### Linux Steps
+### Linux Build Code
 
-1. **Linux set-up**
 ```
 git clone --recursive https://github.com/pine64/blisp.git
 cd blisp
@@ -27,7 +26,7 @@ mkdir -p tools/blisp/data/bl70x
 
 ⛔ Do not use the Pinecil DC barrel jack while updating firmware or it may destroy the PC and pinecil. ⛔
 
-3. **Get Pinecil V2 firmware** from Github Ralim's IronOS
+1. **Get Pinecil V2 firmware** from Github Ralim's IronOS
    
    a. Download the newest stable [firmware release here](https://github.com/Ralim/IronOS/releases) (go to the bottom of the page, below the Assets section, and get the `Pinecilv2.zip` file).
    
@@ -39,7 +38,7 @@ mkdir -p tools/blisp/data/bl70x
    
    d. Could delete the rest of Pinecilv2.zip, it is not needed.
 
-4. Connect Pinecil to PC/laptop: long hold `[-]`, then connect cable. Can release the `[-]` after about 15-20second.
+2. Connect Pinecil to PC/laptop: long hold `[-]`, then connect cable. Can release the `[-]` after about 15-20second.
    
    a. V2 screen should be Empty/black,  if not, then repeat connection, or find another cable/port. 
 
@@ -47,21 +46,21 @@ mkdir -p tools/blisp/data/bl70x
   
    c. use `dmesg -w` if you would like to watch the connection, Pinecil BL706 will connect as Manufacturer: BLIOT, ttyACM device.
 
-5. If this fails, see [troubleshooting below](https://github.com/pine64/blisp#troubleshooting).
+3. If this fails, see [troubleshooting below](https://github.com/pine64/blisp#troubleshooting).
 
-6. If you are in  the folder  `blisp/build/tools/blisp/`   then execute
+4. If you are in  the folder  `blisp/build/tools/blisp/`   then execute
 ```
    sudo ./blisp write -c bl70x --reset Pinecilv2_EN.bin
 ```
 
 Note: if a different language is selected, replace `Pinecilv2_EN.bin` above with the chosen file name.
 
-7. Almost done: unplug from the PC and restart V2. Hold down the minus `[-]` button to see the new version number.
+5. Almost done: unplug from the PC and restart V2. Hold down the minus `[-]` button to see the new version number.
 
-8. Once the flashing is complete. It is recommended to next go to Advanced > Restore Default Settings [details here](https://github.com/Ralim/IronOS/blob/dev/Documentation/GettingStarted.md#settings-menu).
+6. Once the flashing is complete. It is recommended to next go to Advanced > Restore Default Settings [details here](https://github.com/Ralim/IronOS/blob/dev/Documentation/GettingStarted.md#settings-menu).
    Simply go to Advanced settings > Restore default settings, confirm using the `[+]` button. This sets all menu items to defaults, keeps the same firmware version (does not affect any Boot-up logo art if applicable). This is optional, by setting defaults on new firmware first before customizing, it avoids unexpected behavior due to some new changes if you came from a very old version. IronOS usually does not change your custom settings when updating to new releases and usually it's fine.
    
-9. Congradulations, enjoy your update and [Stay Fluxey, my friends!](https://www.reddit.com/r/PINE64official/comments/xk9vxu/most_interesting_man_in_the_world_i_dont_always/?utm_source=share&utm_medium=web2x&context=3)
+7. Congradulations, enjoy your update and [Stay Fluxey, my friends!](https://www.reddit.com/r/PINE64official/comments/xk9vxu/most_interesting_man_in_the_world_i_dont_always/?utm_source=share&utm_medium=web2x&context=3)
 
 # Troubleshooting
 1. If the Pinecil V2 fails to connect to the PC, check the `dmesg` command output.
@@ -83,4 +82,3 @@ Note: if a different language is selected, replace `Pinecilv2_EN.bin` above with
 5. See [Pinecil Wiki](https://wiki.pine64.org/wiki/Pinecil) for hardware information.
 
 6. See [Github Ralim's IronOS](https://ralim.github.io/IronOS/#getting-started) for firmware/software information. This is only the Flasher that loads the firmware; all Pinecil firmware documents and menu instructions are in IronOS.
-
