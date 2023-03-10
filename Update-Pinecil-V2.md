@@ -29,7 +29,7 @@ mkdir -p tools/blisp/data/bl70x
 
 3. **Get Pinecil V2 firmware** from Github Ralim's IronOS
    
-   a. Download the newest stable [firmware release here](https://github.com/Ralim/IronOS/releases) or a beta firmware (go to the bottom of the page, below the Assets section, and get the `Pinecilv2.zip` file).
+   a. Download the newest stable [firmware release here](https://github.com/Ralim/IronOS/releases) (go to the bottom of the page, below the Assets section, and get the `Pinecilv2.zip` file).
    
    b. Extract **Pinecilv2.zip** and select a language file (English = `Pinecilv2_EN.bin`).
    
