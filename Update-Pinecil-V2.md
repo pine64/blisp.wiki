@@ -74,7 +74,7 @@ Note: if a different language is selected, replace `Pinecilv2_EN.bin` above with
     
     d. try a different PC/laptop
     
-2. It is important to hold down the `[-]` minus button _before_ plugging in the Usb-c cable, and do not release the button for another 15-20 seconds. Try to hold it a little longer before releasing if your computer is slow and it is not working. In rare circumstances on fussy USB ports, keep holding the `[-]` for the entire update.
+2. It is important to hold down the `[-]` minus button _before_ plugging in the Usb-c cable, and do not release the button for another 15-20 seconds. Try to hold it a little longer before releasing if your computer is slow and it is not working.
 
 3. If all else fails, then join one of the live community [chat channels here](https://wiki.pine64.org/wiki/Pinecil#Live_Community_Chat) as volunteer Pine64 members might have a hint to get the update working.
 
