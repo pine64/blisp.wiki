@@ -4,7 +4,7 @@
 3. Detailed Instructions are [here](https://wiki.pine64.org/wiki/Pinecil_Firmware) on the Pinecil wiki page.
 4. To Troubleshoot Blisp updates, see [Troubleshooting down below](https://github.com/pine64/blisp/wiki/Update-Pinecil-V2#troubleshooting) and in [Pinecil Wiki](https://wiki.pine64.org/wiki/Pinecil_Firmware#Troubleshoot_V2_Flashing).
 5. If you prefer to build your own Blisp flasher executable from code, or have a different need (i.e., ARM architecture), see below.
-
+<br>
 
 ## Build BLISP Flasher from code
 
