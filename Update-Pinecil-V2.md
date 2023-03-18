@@ -1,9 +1,8 @@
 # 🖥️ Install Options
-1. Easiest way to update the V2 is using the pre-made BLISP flasher for Windows, Linux, and MacOS.
-2. BLISP flasher [downloaded here](https://github.com/pine64/blisp/releases/).
-3. Detailed Instructions are [here](https://wiki.pine64.org/wiki/Pinecil_Firmware) on the Pinecil wiki page.
-4. To Troubleshoot Blisp updates, see [Troubleshooting below](https://github.com/pine64/blisp/wiki/Update-Pinecil-V2#troubleshooting) and in [Pinecil Wiki](https://wiki.pine64.org/wiki/Pinecil_Firmware#Troubleshoot_V2_Flashing).
-5. If you prefer to build Blisp executable from code, or have a different need (i.e., ARM architecture), see below.
+1. Easiest way to update the V2 is using the pre-made BLISP [flasher here](https://github.com/pine64/blisp/releases/) &nbsp; <img width="15" src="https://cdn.simpleicons.org/Windows11/000000" /> <img width="15" src="https://cdn.simpleicons.org/apple/000000" /> <img width="15" src="https://cdn.simpleicons.org/linux/000000" />
+2. Detailed Instructions are on the Pinecil wiki page [here](https://wiki.pine64.org/wiki/Pinecil_Firmware).
+3. To troubleshoot updates, see [Troubleshooting below](https://github.com/pine64/blisp/wiki/Update-Pinecil-V2#troubleshooting) and the [Pinecil Wiki](https://wiki.pine64.org/wiki/Pinecil_Firmware#Troubleshoot_V2_Flashing).
+4. If you prefer to build Blisp executable from code, or have a different need (i.e., ARM architecture), see below.
 
 <br clear="right"/>
 
