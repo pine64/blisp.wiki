@@ -1,4 +1,4 @@
-# 🖥️ Update Pinecil V2
+# 🖥️ Install Options
 1. Easiest way to update the V2 is using the pre-made BLISP flasher for Windows, Linux, and MacOS.
 2. BLISP flasher [downloaded here](https://github.com/pine64/blisp/releases/).
 3. Detailed Instructions are [here](https://wiki.pine64.org/wiki/Pinecil_Firmware) on the Pinecil wiki page.
