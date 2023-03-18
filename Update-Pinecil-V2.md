@@ -6,7 +6,14 @@
 5. If you prefer to build your own Blisp flasher executable from code, or have a different need (i.e., ARM architecture), see below.
 <br>
 
+<br clear="right"/>
+
+<details>
+ <summary>
+
 ## Build BLISP Flasher from code
+
+ </summary>
 
 _Note: this has been tested for the BL706 MCU on x86-64. The build process also works on aarch64 and armv7, and Pinebook Pro ARM._
 
@@ -62,6 +69,8 @@ Note: if a different language is selected, replace `Pinecilv2_EN.bin` above with
    Simply go to Advanced settings > Restore default settings, confirm using the `[+]` button. This sets all menu items to defaults, keeps the same firmware version (does not affect any Boot-up logo art if applicable). This is optional, by setting defaults on new firmware first before customizing, it avoids unexpected behavior due to some new changes if you came from a very old version. IronOS usually does not change your custom settings when updating to new releases and usually it's fine.
    
 7. Congradulations, enjoy your update and [Stay Fluxey, my friends!](https://www.reddit.com/r/PINE64official/comments/xk9vxu/most_interesting_man_in_the_world_i_dont_always/?utm_source=share&utm_medium=web2x&context=3)
+
+</details>
 
 # Troubleshooting
 1. If the Pinecil V2 fails to connect to the PC, check the `dmesg` command output.
