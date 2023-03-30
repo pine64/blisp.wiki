@@ -44,7 +44,7 @@ mkdir -p tools/blisp/data/bl70x
    
    d. Could delete the rest of Pinecilv2.zip, it is not needed.
 
-2. Connect Pinecil to PC/laptop: long hold `[-]`, then connect cable. Can release the `[-]` after about 15-20second.
+2. Connect Pinecil to PC/laptop: long hold `[-]`, then connect cable. Can release the `[-]` after about 10-15 seconds.
    
    a. V2 screen should be Empty/black,  if not, then repeat connection, or find another cable/port. 
 
@@ -81,7 +81,7 @@ Note: if a different language is selected, replace `Pinecilv2_EN.bin` above with
     
     d. try a different PC/laptop
     
-2. It is important to hold down the `[-]` minus button _before_ plugging in the Usb-c cable, and do not release the button for another 15-20 seconds. Try to hold it a little longer before releasing if your computer is slow and it is not working.
+2. It is important to hold down the `[-]` minus button _before_ plugging in the Usb-c cable, and do not release the button for another 10-15 seconds.
 
 3. If all else fails, then join one of the live community [chat channels here](https://wiki.pine64.org/wiki/Pinecil#Live_Community_Chat) as volunteer Pine64 members might have a hint to get the update working.
 
