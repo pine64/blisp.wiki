@@ -57,7 +57,7 @@ mkdir -p tools/blisp/data/bl70x
 
 4. If you are in  the folder  `blisp/build/tools/blisp/`   then execute
 ```
-   sudo ./blisp write -c bl70x --reset ./Pinecilv2_EN.bin
+   sudo ./blisp write -c bl70x --reset Pinecilv2_EN.bin
 ```
 
 If you have an issue with blisp not found, `ls- l` to check permissions and use  `chmod +x ./blisp` to make the blisp file executable. And check that the blisp and Pinecilv2_EN.bin are in the same folder and you are moved into this same folder before executing the command.
@@ -76,7 +76,7 @@ Note: if a different language is selected, replace `Pinecilv2_EN.bin` above with
 
 ## 🛠️  Troubleshooting
 
-1. For MacOS, if you get blisp not found, then check the blisp permissions with `ls -l` and  do  `chmod +x ./blisp`  to make the command executable.
+1. For MacOS, if you get `blisp command not found`, then check the blisp permissions with `ls -l` and  do  `chmod +x ./blisp`  to make the command executable.
 
 2. If the Pinecil V2 fails to connect to the PC, check the `dmesg` command output.
 
