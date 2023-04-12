@@ -1,4 +1,5 @@
 # 🖥️ Install Options
+
 1. Easiest way to update the V2 is using the premade binaries for each OS [download here](https://github.com/pine64/blisp/releases/) &nbsp; <img width="15" src="https://cdn.simpleicons.org/Windows11/000000" /> <img width="15" src="https://cdn.simpleicons.org/apple/000000" /> <img width="15" src="https://cdn.simpleicons.org/linux/000000" />.
 2. Detailed Instructions are on the Pinecil wiki page [here](https://wiki.pine64.org/wiki/Pinecil_Firmware).
 3. To troubleshoot updates, see [Troubleshooting below](https://github.com/pine64/blisp/wiki/Update-Pinecil-V2#troubleshooting) and the [Pinecil Wiki](https://wiki.pine64.org/wiki/Pinecil_Firmware#Troubleshoot_V2_Flashing).
@@ -74,7 +75,10 @@ Note: if a different language is selected, replace `Pinecilv2_EN.bin` above with
 </details>
 
 ## 🛠️  Troubleshooting
-1. If the Pinecil V2 fails to connect to the PC, check the `dmesg` command output.
+
+1. For MacOS, if you get blisp not found, then check the blisp permissions with `ls -l` and  do  `chmod +x ./blisp`  to make the command executable.
+
+2. If the Pinecil V2 fails to connect to the PC, check the `dmesg` command output.
 
     a. try different cable or flip it over: usb-C to C or Usb-A to C.
     
@@ -84,12 +88,12 @@ Note: if a different language is selected, replace `Pinecilv2_EN.bin` above with
     
     d. try a different PC/laptop
     
-2. It is important to hold down the `[-]` minus button _before_ plugging in the Usb-c cable, and do not release the button for another 10-15 seconds.
+3. It is important to hold down the `[-]` minus button _before_ plugging in the Usb-c cable, and do not release the button for another 10-15 seconds.
 
-3. If all else fails, then join one of the live community [chat channels here](https://wiki.pine64.org/wiki/Pinecil#Live_Community_Chat) as volunteer Pine64 members might have a hint to get the update working.
+4. If all else fails, then join one of the live community [chat channels here](https://wiki.pine64.org/wiki/Pinecil#Live_Community_Chat) as volunteer Pine64 members might have a hint to get the update working.
 
-4. Open a new issue ticket in this Github/Blisp flasher at https://github.com/pine64/blisp/issues
+5. Open a new issue ticket in this Github/Blisp flasher at https://github.com/pine64/blisp/issues
 
-5. See [Pinecil Wiki](https://wiki.pine64.org/wiki/Pinecil) for hardware information.
+6. See [Pinecil Wiki](https://wiki.pine64.org/wiki/Pinecil) for hardware information.
 
-6. See [Github Ralim's IronOS](https://ralim.github.io/IronOS/#getting-started) for firmware/software information. This is only the Flasher that loads the firmware; all Pinecil firmware documents and menu instructions are in IronOS.
+7. See [Github Ralim's IronOS](https://ralim.github.io/IronOS/#getting-started) for firmware/software information. This is only the Flasher that loads the firmware; all Pinecil firmware documents and menu instructions are in IronOS.
