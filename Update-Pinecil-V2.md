@@ -26,8 +26,8 @@ cmake --build .
 mkdir tools/blisp/data
 mkdir -p tools/blisp/data/bl70x
 ```
-  Note: the blisp command will now be in `build/tools/blisp/` folder and could later be run with flags as ` ./tools/blisp/blisp` unless you cd into that folder.
-   
+  Note: the blisp command will now be in `build/tools/blisp/` folder and could later be run with flags as ` ./tools/blisp/blisp` unless you cd (change) into that folder.
+
 #### Next steps to use the custom build in Linux
 
 ⛔ Do not use the Pinecil DC barrel jack while updating firmware or it may destroy the PC and pinecil. ⛔
@@ -38,11 +38,11 @@ mkdir -p tools/blisp/data/bl70x
    
    b. Extract **Pinecilv2.zip** and select a language file (English = `Pinecilv2_EN.bin`).
    
-   c. Move the `Pinecilv2_EN.bin` (or selected language) into the same folder as the blisp command.
+   c. Move the `Pinecilv2_EN.bin` (or selected 2-letter language) into the same folder as the blisp command.
    
    `build/tools/blisp/Pinecilv2_EN.bin`
-   
-   d. Could delete the rest of Pinecilv2.zip, it is not needed.
+ 
+   d. Only the Pinecil_EN.BIN file is needed, it is best to Not copy in the *.dfu or other pinecil files into the blisp folder; if you accidentally flash with the *.dfu file, the Pinecil will not work and have a black screen. Those extra files are just automatically made by IronOS since other types of irons use dfu and hex. Could just take the bin file and delete the rest of Pinecilv2.zip, it is not needed.
 
 2. Connect Pinecil to PC/laptop: long hold `[-]`, then connect cable. Can release the `[-]` after about 10-15 seconds.
    
@@ -56,16 +56,19 @@ mkdir -p tools/blisp/data/bl70x
 
 4. If you are in  the folder  `blisp/build/tools/blisp/`   then execute
 ```
-   sudo ./blisp write -c bl70x --reset Pinecilv2_EN.bin
+   sudo ./blisp write -c bl70x --reset ./Pinecilv2_EN.bin
 ```
+
+If you have an issue with blisp not found, `ls- l` to check permissions and use  `chmod +x ./blisp` to make the blisp file executable. And check that the blisp and Pinecilv2_EN.bin are in the same folder and you are moved into this same folder before executing the command.
 
 Note: if a different language is selected, replace `Pinecilv2_EN.bin` above with the chosen file name.
 
 5. Almost done: unplug from the PC and restart V2. Hold down the minus `[-]` button to see the new version number.
 
 6. Once the flashing is complete. It is recommended to next go to Advanced > Restore Default Settings [details here](https://github.com/Ralim/IronOS/blob/dev/Documentation/GettingStarted.md#settings-menu).
+
    Simply go to Advanced settings > Restore default settings, confirm using the `[+]` button. This sets all menu items to defaults, keeps the same firmware version (does not affect any Boot-up logo art if applicable). This is optional, by setting defaults on new firmware first before customizing, it avoids unexpected behavior due to some new changes if you came from a very old version. IronOS usually does not change your custom settings when updating to new releases and usually it's fine.
-   
+
 7. Congradulations, enjoy your update and [Stay Fluxey, my friends!](https://www.reddit.com/r/PINE64official/comments/xk9vxu/most_interesting_man_in_the_world_i_dont_always/?utm_source=share&utm_medium=web2x&context=3)
 
 </details>
