@@ -1,6 +1,6 @@
 # 🖥️ Install Options
 
-1. Easiest way to update the V2 is using the premade binaries for each OS [download here](https://github.com/pine64/blisp/releases/) &nbsp; <img width="15" src="https://cdn.simpleicons.org/Windows11/5791ac" /> <img width="15" src="https://cdn.simpleicons.org/apple/5791ac" /> <img width="15" src="https://cdn.simpleicons.org/linux/5791ac" />.
+1. Easiest way to update the V2 is using the premade binaries for each OS [download here](https://github.com/pine64/blisp/releases/) &nbsp; <img width="15" src="https://cdn.simpleicons.org/Windows11/0078D6" /> <img width="15" src="https://cdn.simpleicons.org/apple/0078D6" /> <img width="15" src="https://cdn.simpleicons.org/linux/0078D6" />.
 2. Detailed Instructions are on the Pinecil wiki page [here](https://wiki.pine64.org/wiki/Pinecil_Firmware).
 3. To troubleshoot updates, see [Troubleshooting below](https://github.com/pine64/blisp/wiki/Update-Pinecil-V2#troubleshooting) and the [Pinecil Wiki](https://wiki.pine64.org/wiki/Pinecil_Firmware#Troubleshoot_V2_Flashing).
 4. If you prefer to build Blisp executable from code, or have a different need (e.g., ARM architecture), see below.
@@ -14,9 +14,11 @@
 
  </summary>
 
-_Note: this has been tested for the BL706 MCU on x86-64. The build process also works on aarch64 and armv7, and Pinebook Pro ARM._
+_Note: this has been tested for Linux x86-64. The build process also works on aarch64 and armv7, and Pinebook Pro ARM._
 
-### Linux Build Code
+_This also works on MacOS._
+
+### Build Code
 
 ```
 git clone --recursive https://github.com/pine64/blisp.git
