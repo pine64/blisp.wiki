@@ -22,7 +22,7 @@
 
 _Note: this has been tested for Linux x86-64. The build process also works on aarch64 and armv7, and Pinebook Pro ARM._
 
-_This also works on MacOS._
+_This also works on MacOS._ (both x86 and M1 MacOS work with premade blisp binary, just chmod +x ./blisp if you get blisp not found).
 
 ### Build Code
 
