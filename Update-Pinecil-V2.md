@@ -101,9 +101,10 @@ Note: if a different language is selected, replace `Pinecilv2_EN.bin` above with
 
 
 
-4.  If "device not found" but it's visible on Windows as a COM port in device manager, then try to use the port argument.
+4.  If "device not found" but Windows shows it as a COM port in device manager, then try to use the port argument which specifies the port blisp uses.
 
    * Details [here on Pinecil Wiki](https://wiki.pine64.org/wiki/Pinecil_Firmware#Troubleshoot_V2_Flashing).
+   * Linus serial port is ttyACM; Windows is COM
    * Example if Pinecil is connected to Serial Port COM3
 
 `.\blisp.exe write -p COM3 -c bl70x --reset .\Pinecilv2_EN.bin`
