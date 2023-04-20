@@ -85,9 +85,9 @@ Note: if a different language is selected, replace `Pinecilv2_EN.bin` above with
 
 ## 🛠️  Troubleshooting
 
-1. For MacOS, if you get `blisp command not found`, then check the blisp permissions with `ls -l` and  do  `chmod +x ./blisp`  to make the command executable.
+1.  For MacOS, if you get `blisp command not found`, then check the blisp permissions with `ls -l` and  do  `chmod +x ./blisp`  to make the command executable.
 
-2. If the Pinecil V2 fails to connect to the PC, check the `dmesg` command output.
+1.  If the Pinecil V2 fails to connect to the PC, check the `dmesg` command output.
 
     a. try different cable or flip it over: usb-C to C or Usb-A to C.
     
@@ -97,17 +97,18 @@ Note: if a different language is selected, replace `Pinecilv2_EN.bin` above with
     
     d. try a different PC/laptop
     
-3. It is important to hold down the `[-]` minus button _before_ plugging in the Usb-c cable, and do not release the button for another 10-15 seconds.
+1.  It is important to hold down the `[-]` minus button _before_ plugging in the Usb-c cable, and do not release the button for another 10-15 seconds.
 
-1. If "device not found" but it's visible on Windows as a COM port in device manager, then try to use the port argument.
 
-     * Details [here on Pinecil Wiki](https://wiki.pine64.org/wiki/Pinecil_Firmware#Troubleshoot_V2_Flashing).
-     * Example if Pinecil is connected to Serial Port COM3
+
+4.  If "device not found" but it's visible on Windows as a COM port in device manager, then try to use the port argument.
+
+   * Details [here on Pinecil Wiki](https://wiki.pine64.org/wiki/Pinecil_Firmware#Troubleshoot_V2_Flashing).
+   * Example if Pinecil is connected to Serial Port COM3
 
 `.\blisp.exe write -p COM3 -c bl70x --reset .\Pinecilv2_EN.bin`
 
-<img src="https://user-images.githubusercontent.com/97197236/233484944-4875d68a-5023-4427-a8f8-0591bddff009.png" width="600">
-
+<img src="https://user-images.githubusercontent.com/97197236/233484944-4875d68a-5023-4427-a8f8-0591bddff009.png" width="600"> <img src="https://user-images.githubusercontent.com/97197236/233486027-b7d04416-7c06-47da-8a68-1524c71d9933.png" >
 
 5. If all else fails, then join one of the live community [chat channels here](https://wiki.pine64.org/wiki/Pinecil#Live_Community_Chat) as volunteer Pine64 members might have a hint to get the update working.
 
