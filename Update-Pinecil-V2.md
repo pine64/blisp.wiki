@@ -99,10 +99,20 @@ Note: if a different language is selected, replace `Pinecilv2_EN.bin` above with
     
 3. It is important to hold down the `[-]` minus button _before_ plugging in the Usb-c cable, and do not release the button for another 10-15 seconds.
 
-4. If all else fails, then join one of the live community [chat channels here](https://wiki.pine64.org/wiki/Pinecil#Live_Community_Chat) as volunteer Pine64 members might have a hint to get the update working.
+1. If "device not found" but it's visible on Windows as a COM port in device manager, then try to use the port argument.
 
-5. Open a new issue ticket in this Github/Blisp flasher at https://github.com/pine64/blisp/issues
+     * Details [here on Pinecil Wiki](https://wiki.pine64.org/wiki/Pinecil_Firmware#Troubleshoot_V2_Flashing).
+     * Example if Pinecil is connected to Serial Port COM3
 
-6. See [Pinecil Wiki](https://wiki.pine64.org/wiki/Pinecil) for hardware information.
+`.\blisp.exe write -p COM3 -c bl70x --reset .\Pinecilv2_EN.bin`
+
+<img src="https://user-images.githubusercontent.com/97197236/233484944-4875d68a-5023-4427-a8f8-0591bddff009.png" width="600">
+
+
+5. If all else fails, then join one of the live community [chat channels here](https://wiki.pine64.org/wiki/Pinecil#Live_Community_Chat) as volunteer Pine64 members might have a hint to get the update working.
+
+6. Open a new issue ticket in this Github/Blisp flasher at https://github.com/pine64/blisp/issues
+
+7. See [Pinecil Wiki](https://wiki.pine64.org/wiki/Pinecil) for hardware information.
 
 7. See [Github Ralim's IronOS](https://ralim.github.io/IronOS/#getting-started) for firmware/software information. This is only the Flasher that loads the firmware; all Pinecil firmware documents and menu instructions are in IronOS.
