@@ -105,7 +105,7 @@ Note: if a different language is selected, replace `Pinecilv2_EN.bin` above with
 
    * Details [here on Pinecil Wiki](https://wiki.pine64.org/wiki/Pinecil_Firmware#Troubleshoot_V2_Flashing).
    * Linus serial port is ttyACM; Windows is COM
-   * Example if Pinecil is connected to Serial Port COM3
+   * Example if Pinecil is connected to Serial Port COM3 (yours may be different)
 
 `.\blisp.exe write -p COM3 -c bl70x --reset .\Pinecilv2_EN.bin`
 
