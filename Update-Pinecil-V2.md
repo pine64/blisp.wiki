@@ -10,8 +10,8 @@
 
 
 2. Detailed Instructions in Pinecil wiki [here](https://wiki.pine64.org/wiki/Pinecil_Firmware#Update_V2:_Windows).
-3. For any issues, see [Troubleshooting below](https://github.com/pine64/blisp/wiki/Update-Pinecil-V2#troubleshooting) and the [Pinecil Wiki](https://wiki.pine64.org/wiki/Pinecil_Firmware#Troubleshoot_V2_Flashing).
-4. If you prefer to build Blisp executable from code, or have a different need (e.g., ARM architecture), see below.
+3. For issues, see [Troubleshooting below](https://github.com/pine64/blisp/wiki/Update-Pinecil-V2#troubleshooting) and the [Pinecil Wiki](https://wiki.pine64.org/wiki/Pinecil_Firmware#Troubleshoot_V2_Flashing).
+4. If you want to build Blisp executable from code or have a different need (e.g., ARM architecture), see below.
 
 <br clear="right"/>
 
@@ -91,7 +91,7 @@ mkdir -p tools/blisp/data/bl70x
 <details>
  <summary>
 
-## 🛠️  Troubleshooting
+## :stethoscope:  Troubleshooting
  </summary>
 
 1.  For MacOS, if you get `blisp command not found`, then check the blisp permissions with `ls -l` and  do  `chmod +x ./blisp`  to make the command executable. This was reported to solve problem with M1 for macOS.
