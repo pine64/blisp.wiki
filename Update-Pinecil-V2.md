@@ -109,14 +109,13 @@ mkdir -p tools/blisp/data/bl70x
 1.  It is important to hold down the `[-]` minus button _before_ plugging in the Usb-c cable, and do not release the button for another 10-15 seconds.
 
 
-
-4.  If "device not found" but Windows shows it as a COM port in device manager, then try to use the port argument which specifies the port blisp uses.
+4.  If "device not found" but Windows shows it as a COM port in device manager, then try to use the Port argument which specifies the port blisp uses.
 
    * Details [here on Pinecil Wiki](https://wiki.pine64.org/wiki/Pinecil_Firmware#Troubleshoot_V2_Flashing).
    * Linus serial port is ttyACM; Windows is COM
-   * Example if Pinecil is connected to Serial Port COM3 (yours may be different)
+   * Example command if Pinecil is connected to Serial Port COM3 (yours may be different)
 
-`.\blisp.exe write -p COM3 -c bl70x --reset .\Pinecilv2_EN.bin`
+    .\blisp.exe write -p COM3 -c bl70x --reset .\Pinecilv2_EN.bin
 
 <img src="https://user-images.githubusercontent.com/97197236/233484944-4875d68a-5023-4427-a8f8-0591bddff009.png" width="600"> <img src="https://user-images.githubusercontent.com/97197236/233486027-b7d04416-7c06-47da-8a68-1524c71d9933.png" >
 
