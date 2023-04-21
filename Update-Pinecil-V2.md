@@ -88,8 +88,11 @@ mkdir -p tools/blisp/data/bl70x
 7. Congradulations, enjoy your update and [Stay Fluxey, my friends!](https://www.reddit.com/r/PINE64official/comments/xk9vxu/most_interesting_man_in_the_world_i_dont_always/?utm_source=share&utm_medium=web2x&context=3)
 
 </details>
+<details>
+ <summary>
 
 ## 🛠️  Troubleshooting
+ </summary>
 
 1.  For MacOS, if you get `blisp command not found`, then check the blisp permissions with `ls -l` and  do  `chmod +x ./blisp`  to make the command executable. This was reported to solve problem with M1 for macOS.
 
@@ -123,4 +126,5 @@ mkdir -p tools/blisp/data/bl70x
 
 7. See [Pinecil Wiki](https://wiki.pine64.org/wiki/Pinecil) for hardware information.
 
-7. See [Github Ralim's IronOS](https://ralim.github.io/IronOS/#getting-started) for firmware/software information. This is only the Flasher that loads the firmware; all Pinecil firmware documents and menu instructions are in IronOS.
+8. See [Github Ralim's IronOS](https://ralim.github.io/IronOS/#getting-started) for firmware/software information. This is only the Flasher that loads the firmware; all Pinecil firmware documents and menu instructions are in IronOS.
+</details>
