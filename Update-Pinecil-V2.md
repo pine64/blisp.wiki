@@ -55,25 +55,29 @@ mkdir -p tools/blisp/data/bl70x
  
    d. Only the Pinecil_EN.BIN file is needed, it is best to **Not** copy in the *.dfu or other pinecil files into the blisp folder; if you accidentally flash with the *.dfu file, the Pinecil will not work and have a black screen. Those extra files are just automatically compiled by IronOS since other types of irons use dfu and hex. Could just take the bin file and delete the rest of Pinecilv2.zip, it is not needed.
 
-2. Connect Pinecil to PC/laptop: long hold `[-]`, then connect cable. Can release the `[-]` after about 10-15 seconds.
+2. Connect Pinecil to PC by putting it into flashing mode: press and hold minus `[-]` button, then insert power cable, hold minus for 10 seconds, release.
    
-   a. V2 screen should be Empty/black,  if not, then repeat connection, or find another cable/port. 
+   a. screen should be black/empty,  if not,  repeat connection, or find another cable/port.
 
    b. Pinecil connects as a serial port (Linux = /dev/ttyACM_x_, Windows = COM_x_).
   
-   c. use `dmesg -w` if you would like to watch the connection, Pinecil BL706 will connect as Manufacturer: BLIOT, ttyACM device.
+   c. use `dmesg -w` if you would like to watch the connection, on Linux, BL706 will connect as Manufacturer: BLIOT, ttyACM device.
 
-3. If this fails, see [troubleshooting below](https://github.com/pine64/blisp#troubleshooting).
+3. If connection fails, see [troubleshooting below](https://github.com/pine64/blisp#troubleshooting).
 
-4. If you are in  the folder  `blisp/build/tools/blisp/`   then execute
+1.  If you are in  the folder  `blisp/build/tools/blisp/`   then execute
 
 ```
    sudo ./blisp write -c bl70x --reset Pinecilv2_EN.bin
 ```
 
-If you have an issue with blisp not found, `ls- l` to check permissions and use  `chmod +x ./blisp` to make the blisp file executable. And check that the blisp and Pinecilv2_EN.bin are in the same folder and you are moved into this same folder before executing the command.
+   * If you have an issue with blisp not found, `ls- l` to check permissions and use  `chmod +x ./blisp` to make the blisp file executable.
+   * Check that the blisp and Pinecilv2_EN.bin are in the same folder and you are moved into this same folder before executing the command.
+   * try the port argument to directly connect to  specific port Pinecil is on  (linux = ttyACM, windows = COM).
 
-Note: if a different language is selected, replace `Pinecilv2_EN.bin` above with the chosen file name (must be a *.bin file).
+       `.\blisp.exe write -p COM3 -c bl70x --reset .\Pinecilv2_EN.bin`
+
+   * Note: if a different language is selected, replace `Pinecilv2_EN.bin` above with the chosen file name (must be a *.bin file).
 
 5. Almost done: unplug from the PC and restart V2. Hold down the minus `[-]` button to see the new version number.
 
