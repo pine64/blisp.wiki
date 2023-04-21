@@ -4,11 +4,13 @@
    
     `.\blisp.exe write -c bl70x --reset .\Pinecilv2_EN.bin  # windows`
 
-   `sudo ./blisp write -c bl70x --reset Pinecilv2_EN.bin   # linux or mac`
+   `sudo ./blisp write -c bl70x --reset Pinecilv2_EN.bin   # linux or macos`
+
+   `chmod +x ./blisp  # macos, if you get blisp command not found`
 
 
 2. Detailed Instructions in Pinecil wiki [here](https://wiki.pine64.org/wiki/Pinecil_Firmware#Update_V2:_Windows).
-3. To troubleshoot updates, see [Troubleshooting below](https://github.com/pine64/blisp/wiki/Update-Pinecil-V2#troubleshooting) and the [Pinecil Wiki](https://wiki.pine64.org/wiki/Pinecil_Firmware#Troubleshoot_V2_Flashing).
+3. For any issues, see [Troubleshooting below](https://github.com/pine64/blisp/wiki/Update-Pinecil-V2#troubleshooting) and the [Pinecil Wiki](https://wiki.pine64.org/wiki/Pinecil_Firmware#Troubleshoot_V2_Flashing).
 4. If you prefer to build Blisp executable from code, or have a different need (e.g., ARM architecture), see below.
 
 <br clear="right"/>
