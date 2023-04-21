@@ -53,7 +53,7 @@ mkdir -p tools/blisp/data/bl70x
    
    `build/tools/blisp/Pinecilv2_EN.bin`
  
-   d. Only the Pinecil_EN.BIN file is needed, it is best to **Not** copy in the *.dfu or other pinecil files into the blisp folder; if you accidentally flash with the *.dfu file, the Pinecil will not work and have a black screen. Those extra files are just automatically compiles by IronOS since other types of irons use dfu and hex. Could just take the bin file and delete the rest of Pinecilv2.zip, it is not needed.
+   d. Only the Pinecil_EN.BIN file is needed, it is best to **Not** copy in the *.dfu or other pinecil files into the blisp folder; if you accidentally flash with the *.dfu file, the Pinecil will not work and have a black screen. Those extra files are just automatically compiled by IronOS since other types of irons use dfu and hex. Could just take the bin file and delete the rest of Pinecilv2.zip, it is not needed.
 
 2. Connect Pinecil to PC/laptop: long hold `[-]`, then connect cable. Can release the `[-]` after about 10-15 seconds.
    
