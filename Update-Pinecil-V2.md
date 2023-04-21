@@ -87,7 +87,7 @@ Note: if a different language is selected, replace `Pinecilv2_EN.bin` above with
 
 ## 🛠️  Troubleshooting
 
-1.  For MacOS, if you get `blisp command not found`, then check the blisp permissions with `ls -l` and  do  `chmod +x ./blisp`  to make the command executable.
+1.  For MacOS, if you get `blisp command not found`, then check the blisp permissions with `ls -l` and  do  `chmod +x ./blisp`  to make the command executable. This was reported to solve problem with M1 for macOS.
 
 1.  If the Pinecil V2 fails to connect to the PC, check the `dmesg` command output.
 
